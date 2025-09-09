@@ -30,10 +30,6 @@ WeatherApp/
 │── weather_demo.mp4.mp4 ✅ Demo video
 │── README.md
 
-🎥 Demo Video
-
-Watch the demo here 👇
-[▶️ Click here to watch the demo](https://github.com/gaurivvv/WeatherApp/blob/main/weather_demo.mp4.mp4?raw=true)
 
 📖 Concepts Learned
 How to use external APIs in Java
